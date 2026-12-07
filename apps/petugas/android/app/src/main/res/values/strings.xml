@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Petugas Parkir</string>
+    <string name="title_activity_main">Petugas Parkir</string>
+    <string name="package_name">io.volantis.parkirliar.petugas</string>
+    <string name="custom_url_scheme">io.volantis.parkirliar.petugas</string>
+</resources>

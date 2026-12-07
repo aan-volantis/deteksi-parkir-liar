@@ -1,0 +1,18 @@
+{
+  "name": "parkir-liar-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Prototype Deteksi Parkir Liar Berbasis Computer Vision - Volantis x Pemkot Yogyakarta",
+  "workspaces": ["shared", "server", "apps/web", "apps/petugas"],
+  "scripts": {
+    "dev": "concurrently -k -n api,web,petugas -c yellow,blue,green \"npm:dev:api\" \"npm:dev:web\" \"npm:dev:petugas\"",
+    "dev:api": "npm run dev -w server",
+    "dev:web": "npm run dev -w apps/web",
+    "dev:petugas": "npm run dev -w apps/petugas",
+    "check": "npm run check -w apps/web && npm run check -w apps/petugas",
+    "build": "npm run build -w apps/web && npm run build -w apps/petugas"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

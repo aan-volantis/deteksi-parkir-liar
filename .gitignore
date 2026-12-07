@@ -1,0 +1,8 @@
+node_modules
+build
+.svelte-kit
+.env
+android/app/build
+android/.gradle
+android/build
+android/local.properties

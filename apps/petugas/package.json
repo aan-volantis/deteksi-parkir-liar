@@ -1,0 +1,39 @@
+{
+	"name": "@parkir/petugas",
+	"private": true,
+	"version": "0.1.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"android:add": "vite build && cap add android && node scripts/patch-android.mjs",
+		"android:sync": "vite build && cap sync android",
+		"android:open": "cap open android",
+		"android:run": "vite build && cap sync android && cap run android"
+	},
+	"devDependencies": {
+		"@fontsource-variable/inter": "^5.2.8",
+		"@fontsource/space-grotesk": "^5.2.10",
+		"@lucide/svelte": "^1.88.0",
+		"@sveltejs/adapter-static": "^3.0.11",
+		"@sveltejs/kit": "~2.70.4",
+		"@sveltejs/vite-plugin-svelte": "^6.2.1",
+		"@tailwindcss/vite": "^4.3.5",
+		"svelte": "^5.60.2",
+		"svelte-check": "^4.3.4",
+		"tailwindcss": "^4.3.5",
+		"typescript": "^5.9.3",
+		"vite": "^7.3.8",
+		"@capacitor/cli": "^8.3.8"
+	},
+	"dependencies": {
+		"@capacitor/android": "^8.3.8",
+		"@capacitor/app": "^8.0.0",
+		"@capacitor/camera": "^8.2.7",
+		"@capacitor/core": "^8.3.8",
+		"@capacitor/haptics": "^8.0.2",
+		"@capacitor/local-notifications": "^8.0.0"
+	}
+}
